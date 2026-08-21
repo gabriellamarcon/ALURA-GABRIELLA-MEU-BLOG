@@ -1,0 +1,102 @@
+/* Variáveis de Cores para o Tema */
+:root {
+    --cor-primaria: #ffffff;
+    --cor-secundaria: #0056b3;
+    --cor-texto: #333333;
+    --cor-fundo: #f4f4f9;
+    --cor-card: #ffffff;
+}
+
+.tema-escuro {
+    --cor-primaria: #1a1a1a;
+    --cor-secundaria: #4da3ff;
+    --cor-texto: #f4f4f9;
+    --cor-fundo: #121212;
+    --cor-card: #1e1e1e;
+}
+
+* {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.btn-tema-escuro {
+    background-color: var(--cor-secundaria);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.tema-escuro .btn-tema-escuro {
+    background-color: var(--cor-secundaria);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 600px;
+    width: 100%;
+}
+
+article {
+    background-color: var(--cor-card);
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: var(--cor-secundaria);
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.autor {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Garante que os botões fiquem lado a lado */
+.interacoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.botao-acao {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: var(--cor-texto);
+    font-size: 1rem;
+}
+
+.botao-acao.curtido {
+    background-color: rgba(0, 86, 179, 0.1);
+    border-color: var(--cor-secundaria);
+}

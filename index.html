@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MEU BLOG!!!</h1>
+        <p>Olá, seja bem-vindo! Aquí neste blog vou compartilhar curiosidades aleatórias e divertidas</p>
+        <button class="btn-tema-escuro" onclick="alternarTema()">Trocar Tema</button>
+    </header>
+
+    <main>
+        <!-- Post 1 -->
+        <article>
+            <h2>Meu primeiro post</h2>
+            <span class="autor">Por: Gabriella Marcon</span>
+            <p>Ketchup farmacêutico: Antigamente, o ketchup era vendido e anunciado como um remédio curativo 🍅🤒.</p>
+            <div class="interacoes grupo-interacoes">
+                <button class="botao-acao" onclick="curtir('like-1', this)">❤️ <span id="like-1">0</span></button>
+                <button class="botao-acao" onclick="curtir('applause-1', this)">🔥 <span id="applause-1">0</span></button>
+            </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article>
+            <h2>Meu segundo post</h2>
+            <span class="autor">Por: Gabriella Marcon</span>
+            <p>Porquinhos carentes: Na Suíça, é ilegal ter apenas um porquinho-da-índia por lei, pois eles se sentem sozinhos 🥺💕.</p>
+            <div class="interacoes grupo-interacoes">
+                <button class="botao-acao" onclick="curtir('like-2', this)">❤️ <span id="like-2">0</span></button>
+                <button class="botao-acao" onclick="curtir('applause-2', this)">🔥 <span id="applause-2">0</span></button>
+            </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article>
+            <h2>Meu terceiro post</h2>
+            <span class="autor">Por: Gabriella Marcon</span>
+            <p>Gatos alérgicos: Alguns felinos desenvolvem alergia a seres humanos 😳🐈.</p>
+            <div class="interacoes grupo-interacoes">
+                <button class="botao-acao" onclick="curtir('like-3', this)">❤️ <span id="like-3">0</span></button>
+                <button class="botao-acao" onclick="curtir('applause-3', this)">🔥 <span id="applause-3">0</span></button>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
